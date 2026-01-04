@@ -1,0 +1,24 @@
+.swimmingpool{
+    /* border: 2px dotted green; */
+    height: 600px; width: 500px;
+    margin: 0 auto;
+    position: relative;
+    font-family: monospace;
+}
+#boy{
+position: absolute;
+z-index:0;
+top: 100px;
+    
+}
+#ring{
+ position: absolute;  
+  top: 140px;
+  z-index: -1;
+
+}
+#water{
+    position: absolute;
+    top: 175px;
+    z-index: -2;
+}
